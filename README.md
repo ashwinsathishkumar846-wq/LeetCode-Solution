@@ -188,6 +188,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 | ------- |
 | [0013-roman-to-integer](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0189-rotate-array) |
+| [0292-nim-game](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0292-nim-game) |
 | [0412-fizz-buzz](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0412-fizz-buzz) |
 | [1512-number-of-good-pairs](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1512-number-of-good-pairs) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1523-count-odd-numbers-in-an-interval-range) |
@@ -313,4 +314,24 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 |  |
 | ------- |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/2481-minimum-cuts-to-divide-a-circle) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
