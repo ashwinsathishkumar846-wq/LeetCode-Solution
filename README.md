@@ -190,6 +190,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 | [0009-palindrome-number](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0189-rotate-array) |
+| [0258-add-digits](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0258-add-digits) |
 | [0292-nim-game](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0292-nim-game) |
 | [0412-fizz-buzz](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0412-fizz-buzz) |
 | [1025-divisor-game](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1025-divisor-game) |
@@ -291,6 +292,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0412-fizz-buzz) |
 | [2582-pass-the-pillow](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/2582-pass-the-pillow) |
 ## DP on Trees
@@ -317,6 +319,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0258-add-digits) |
 | [2413-smallest-even-multiple](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/2413-smallest-even-multiple) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Geometry
