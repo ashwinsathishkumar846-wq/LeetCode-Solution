@@ -186,6 +186,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0189-rotate-array) |
 | [0292-nim-game](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0292-nim-game) |
