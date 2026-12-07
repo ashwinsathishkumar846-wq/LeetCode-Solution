@@ -202,6 +202,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 | [1512-number-of-good-pairs](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1512-number-of-good-pairs) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1716-calculate-money-in-leetcode-bank) |
+| [1952-three-divisors](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1952-three-divisors) |
 | [2119-a-number-after-a-double-reversal](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/2119-a-number-after-a-double-reversal) |
 | [2169-count-operations-to-obtain-zero](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/2169-count-operations-to-obtain-zero) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/2348-number-of-zero-filled-subarrays) |
@@ -326,11 +327,13 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 ## Enumeration
 |  |
 | ------- |
+| [1952-three-divisors](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1952-three-divisors) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Number Theory
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0258-add-digits) |
+| [1952-three-divisors](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1952-three-divisors) |
 | [2413-smallest-even-multiple](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/2413-smallest-even-multiple) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Geometry
@@ -368,4 +371,12 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0070-climbing-stairs) |
+## Prime Factorization
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1952-three-divisors) |
+## Sieve Theory
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1952-three-divisors) |
 <!---LeetCode Topics End-->
