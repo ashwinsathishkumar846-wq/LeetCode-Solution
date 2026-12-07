@@ -199,6 +199,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 | [2413-smallest-even-multiple](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/2413-smallest-even-multiple) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [2544-alternating-digit-sum](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/2544-alternating-digit-sum) |
 | [2582-pass-the-pillow](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/2582-pass-the-pillow) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
