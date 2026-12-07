@@ -190,6 +190,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 | [0007-reverse-integer](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0013-roman-to-integer) |
+| [0070-climbing-stairs](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0258-add-digits) |
@@ -255,6 +256,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 | ------- |
 | [0045-jump-game-ii](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0678-valid-parenthesis-string](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0678-valid-parenthesis-string) |
 | [1025-divisor-game](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1025-divisor-game) |
@@ -362,4 +364,8 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0202-happy-number) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
