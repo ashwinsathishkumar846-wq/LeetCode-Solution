@@ -197,6 +197,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 | [0412-fizz-buzz](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0412-fizz-buzz) |
 | [1025-divisor-game](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1025-divisor-game) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1512-number-of-good-pairs](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1512-number-of-good-pairs) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2119-a-number-after-a-double-reversal](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/2119-a-number-after-a-double-reversal) |
@@ -213,6 +214,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 | ------- |
 | [0136-single-number](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0191-number-of-1-bits) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Divide and Conquer
 |  |
 | ------- |
