@@ -178,6 +178,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 | [0011-container-with-most-water](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0011-container-with-most-water) |
 | [0088-merge-sorted-array](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0202-happy-number) |
 ## Sorting
 |  |
 | ------- |
@@ -190,6 +191,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 | [0009-palindrome-number](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0258-add-digits) |
 | [0292-nim-game](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0292-nim-game) |
 | [0412-fizz-buzz](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0412-fizz-buzz) |
@@ -221,6 +223,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 | [0013-roman-to-integer](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0013-roman-to-integer) |
 | [0041-first-missing-positive](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0049-group-anagrams) |
+| [0202-happy-number](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0205-isomorphic-strings) |
 | [0535-encode-and-decode-tinyurl](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0535-encode-and-decode-tinyurl) |
 | [1189-maximum-number-of-balloons](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1189-maximum-number-of-balloons) |
@@ -349,4 +352,8 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 | ------- |
 | [0292-nim-game](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1025-divisor-game) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
