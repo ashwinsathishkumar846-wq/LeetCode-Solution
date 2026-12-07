@@ -201,6 +201,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 | [1512-number-of-good-pairs](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1512-number-of-good-pairs) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2119-a-number-after-a-double-reversal](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/2119-a-number-after-a-double-reversal) |
+| [2169-count-operations-to-obtain-zero](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/2169-count-operations-to-obtain-zero) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2413-smallest-even-multiple](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/2413-smallest-even-multiple) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/2481-minimum-cuts-to-divide-a-circle) |
@@ -299,6 +300,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 | ------- |
 | [0258-add-digits](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0412-fizz-buzz) |
+| [2169-count-operations-to-obtain-zero](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/2169-count-operations-to-obtain-zero) |
 | [2582-pass-the-pillow](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/2582-pass-the-pillow) |
 ## DP on Trees
 |  |
