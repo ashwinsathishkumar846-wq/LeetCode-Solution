@@ -191,6 +191,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 | [0292-nim-game](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0292-nim-game) |
 | [0412-fizz-buzz](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0412-fizz-buzz) |
 | [1025-divisor-game](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1025-divisor-game) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1512-number-of-good-pairs](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1512-number-of-good-pairs) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2119-a-number-after-a-double-reversal](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/2119-a-number-after-a-double-reversal) |
