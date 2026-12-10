@@ -168,6 +168,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0189-rotate-array](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0189-rotate-array) |
 | [0643-maximum-average-subarray-i](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0643-maximum-average-subarray-i) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1512-number-of-good-pairs) |
 | [1929-concatenation-of-array](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1929-concatenation-of-array) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/2348-number-of-zero-filled-subarrays) |
@@ -185,6 +186,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 | ------- |
 | [0049-group-anagrams](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0088-merge-sorted-array) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Math
 |  |
 | ------- |
@@ -236,6 +238,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 | [0205-isomorphic-strings](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0205-isomorphic-strings) |
 | [0535-encode-and-decode-tinyurl](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0535-encode-and-decode-tinyurl) |
 | [1189-maximum-number-of-balloons](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1189-maximum-number-of-balloons) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1512-number-of-good-pairs) |
 ## String
 |  |
@@ -382,4 +385,8 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 |  |
 | ------- |
 | [1952-three-divisors](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1952-three-divisors) |
+## Counting Sort
+|  |
+| ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 <!---LeetCode Topics End-->
