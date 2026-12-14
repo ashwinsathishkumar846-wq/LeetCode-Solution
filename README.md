@@ -181,6 +181,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 | [0088-merge-sorted-array](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0202-happy-number) |
+| [0344-reverse-string](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0344-reverse-string) |
 ## Sorting
 |  |
 | ------- |
@@ -246,6 +247,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 | [0013-roman-to-integer](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0205-isomorphic-strings) |
+| [0344-reverse-string](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0412-fizz-buzz) |
 | [0535-encode-and-decode-tinyurl](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0535-encode-and-decode-tinyurl) |
 | [0678-valid-parenthesis-string](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0678-valid-parenthesis-string) |
