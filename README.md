@@ -246,6 +246,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0013-roman-to-integer) |
+| [0020-valid-parentheses](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0344-reverse-string) |
@@ -284,6 +285,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0094-binary-tree-inorder-traversal) |
 | [0678-valid-parenthesis-string](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0678-valid-parenthesis-string) |
 | [0844-backspace-string-compare](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0844-backspace-string-compare) |
@@ -292,6 +294,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0020-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0678-valid-parenthesis-string) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
