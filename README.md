@@ -163,6 +163,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 | [0045-jump-game-ii](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0055-jump-game) |
+| [0075-sort-colors](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0136-single-number) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
@@ -178,6 +179,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0011-container-with-most-water) |
+| [0075-sort-colors](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0202-happy-number) |
@@ -187,6 +189,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0049-group-anagrams) |
+| [0075-sort-colors](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0088-merge-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Math
@@ -398,4 +401,12 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
