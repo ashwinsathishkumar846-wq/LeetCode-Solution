@@ -172,6 +172,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1512-number-of-good-pairs) |
 | [1929-concatenation-of-array](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1929-concatenation-of-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/2348-number-of-zero-filled-subarrays) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -185,6 +186,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 | [0202-happy-number](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0344-reverse-string) |
 | [0844-backspace-string-compare](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/0844-backspace-string-compare) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Sorting
 |  |
 | ------- |
@@ -260,6 +262,7 @@ That accounts for all 78 solved problems: 76 with Java code here, 2 without.
 | [1189-maximum-number-of-balloons](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1189-maximum-number-of-balloons) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ashwinsathishkumar846-wq/LeetCode-Solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Counting
 |  |
 | ------- |
